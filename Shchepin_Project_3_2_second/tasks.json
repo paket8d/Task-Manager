@@ -1,0 +1,67 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "name": "Do smth1",
+      "desc": "Please",
+      "dateOfCreation": "2025-03-12",
+      "deadline": "2025-03-14",
+      "status": "Done",
+      "priority": "High"
+    },
+    {
+      "id": 2,
+      "name": "Do smth2",
+      "desc": "Please",
+      "dateOfCreation": "2025-03-12",
+      "deadline": "2025-03-20",
+      "status": "In progress",
+      "priority": "High"
+    },
+    {
+      "id": 3,
+      "name": "Do smth3",
+      "desc": "Please",
+      "dateOfCreation": "2025-03-17",
+      "deadline": "2025-03-20",
+      "status": "Done",
+      "priority": "High"
+    },
+    {
+      "id": 5,
+      "name": "Do smth5",
+      "desc": "Please",
+      "dateOfCreation": "2025-03-12",
+      "deadline": "2025-03-15",
+      "status": "In progress",
+      "priority": "High"
+    },
+    {
+      "id": 6,
+      "name": "Do smth6",
+      "desc": "Please",
+      "dateOfCreation": "2025-03-12",
+      "deadline": "2025-03-16",
+      "status": "No status",
+      "priority": "High"
+    },
+    {
+      "id": 7,
+      "name": "Do smth7",
+      "desc": "Please",
+      "dateOfCreation": "2025-03-12",
+      "deadline": "2025-03-18",
+      "status": "Not started",
+      "priority": "High"
+    },
+    {
+      "id": 8,
+      "name": "2",
+      "desc": "2",
+      "dateOfCreation": "2022-02-22",
+      "deadline": "2022-02-24",
+      "status": "Done",
+      "priority": "High"
+    }
+  ]
+}

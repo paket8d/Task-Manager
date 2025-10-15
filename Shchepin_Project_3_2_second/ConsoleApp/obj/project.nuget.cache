@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "LjmqOE1CrbE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\paket8d\\source\\repos\\Shchepin_Project_3_2_second\\ConsoleApp\\ConsoleApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\paket8d\\.nuget\\packages\\spectre.console\\0.49.1\\spectre.console.0.49.1.nupkg.sha512"
+  ],
+  "logs": []
+}
